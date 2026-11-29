@@ -1,6 +1,6 @@
 cask "filewise" do
-  version "0.9.0"
-  sha256 "6422aaaf96c27ef05f4be135c98b6ff4fce205d01a24e1bfe3c3a151c076da1f"
+  version "0.9.1"
+  sha256 "218360e65ecf018de92d5777130c13c0584e44fdab2a5b752ca3a9296f5ead28"
 
   url "https://dl-filewise.gatheon.com/Filewise_v#{version}_slim.dmg"
   name "Filewise"
