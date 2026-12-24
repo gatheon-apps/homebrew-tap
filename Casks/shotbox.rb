@@ -1,6 +1,6 @@
 cask "shotbox" do
-  version "0.12.10"
-  sha256 "a388178bf26bd353a5927358bece9d6e1c2895806144aabd1ca08333fb793ef9"
+  version "0.12.11"
+  sha256 "d4b28652d390ae9f4ceaeee29da9f57567c4dd0c0d22af7ed7a745e18b8bde3e"
 
   url "https://dl-box.gatheon.com/Shotbox-#{version}.dmg"
   name "Shotbox"
