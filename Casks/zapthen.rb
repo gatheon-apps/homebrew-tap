@@ -1,6 +1,6 @@
 cask "zapthen" do
-  version "0.70.11"
-  sha256 "0671d156e3f816e72d99eeb01ef41b34fa1ac0ce87fd0a78ede089b157f70ed1"
+  version "0.71.0"
+  sha256 "db6a0093ee852f21ebd93a35573d522bf4a42386149e2c6a25b6b5c6e5bf68ae"
 
   url "https://github.com/depthsky2016/zapthen/releases/download/v#{version}/Zapthen-#{version}.dmg",
       verified: "github.com/depthsky2016/zapthen/"
